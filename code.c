@@ -10,6 +10,18 @@ typedef struct{
     float gpa;
 }Student;
 
+Student info[MAX];
+int count = 0;
+
+int searchStudent(int id){
+    for(int i=0; i<count; i++){
+        if(info[i].id == id){
+            return i;
+        }
+    }
+    return -1;
+}
+
 int main (void){
 int choice;
 do{
@@ -30,7 +42,7 @@ do{
             // Display Students
             break;
         case 3:
-            // Search Student
+            searchStudent();
             break;
         case 4:
             // Update Student

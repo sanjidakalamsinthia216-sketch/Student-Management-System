@@ -12,7 +12,7 @@ A command-line application for managing university student records built using C
 📁Project Structure:
 <br>
 - `code.c/` — Source code
-- `docs/` — Screenshots and documentation
+
 
 👤Author :
 <br>
